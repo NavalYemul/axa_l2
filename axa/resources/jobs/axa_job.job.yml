@@ -1,0 +1,25 @@
+resources:
+  jobs:
+    axa_job:
+      name: axa_job
+      tasks:
+        - task_key: pipelineETL
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.pipeline_ny_pipeline.id}
+        - task_key: dashboard
+          depends_on:
+            - task_key: pipelineETL
+          dashboard_task:
+            subscription:
+              attachment:
+                page_attachment: {}
+            dashboard_id: 01f1ee169f0d1670ab846707c1146f51
+      queue:
+        enabled: true
+      parameters:
+        - name: target_catalog
+          default: ${var.target_catalog}
+        - name: source_path
+          default: ${var.source_path}
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/Users/tlyemul@gmail.com
