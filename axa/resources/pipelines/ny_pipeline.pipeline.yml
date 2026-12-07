@@ -1,0 +1,18 @@
+resources:
+  pipelines:
+    pipeline_ny_pipeline:
+      name: ny_pipeline
+      libraries:
+        - glob:
+            include: /Workspace/Users/tlyemul@gmail.com/axa/src/ny_pipeline/transformations/**
+
+      catalog: ${var.target_catalog}
+      schema: naval_bronze
+      photon: true
+
+      parameters:
+        target_catalog: ${var.target_catalog}
+        source_path: ${var.source_path} 
+
+      serverless: true
+      root_path: /Workspace/Users/tlyemul@gmail.com/axa/src/ny_pipeline
