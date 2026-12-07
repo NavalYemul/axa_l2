@@ -1,0 +1,9 @@
+agent_id,agent_name,branch_name,city,state,region,hire_date,agent_status
+AG301,Agent 01,Nashik Central,Nashik,Maharashtra,SOUTH,2016-02-15,ACTIVE
+AG302,Agent 02,Bengaluru West,Bengaluru,Karnataka,NORTH,2017-03-15,ACTIVE
+AG303,Agent 03,Chennai Central,Chennai,Tamil Nadu,EAST,2018-04-15,ACTIVE
+AG304,Agent 04,Ahmedabad West,Ahmedabad,Gujarat,WEST,2019-05-15,ACTIVE
+AG305,Agent 05,Mumbai Central,Mumbai,Maharashtra,SOUTH,20110-06-15,ACTIVE
+AG306,Agent 06,Nashik West,Nashik,Maharashtra,NORTH,20111-07-15,ACTIVE
+AG307,Agent 07,Bengaluru Central,Bengaluru,Karnataka,EAST,20112-08-15,ACTIVE
+AG308,Agent 08,Chennai West,Chennai,Tamil Nadu,WEST,2015-09-15,INACTIVE

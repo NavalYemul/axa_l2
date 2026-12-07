@@ -1,0 +1,6 @@
+product_id,product_name,insurance_type,coverage_category,default_term_months
+PRD01,Motor Protect,MOTOR,VEHICLE,12
+PRD02,Health Secure,HEALTH,MEDICAL,12
+PRD03,Life Advantage,LIFE,LIFE,240
+PRD04,Home Shield,PROPERTY,PROPERTY,12
+PRD05,Travel Plus,TRAVEL,TRAVEL,1
