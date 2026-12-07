@@ -1,0 +1,2 @@
+{"table": "policies", "operation": "UPDATE", "event_sequence": 1009, "policy_id": "POL00002", "event_timestamp": "2026-12-05T10:49:00Z", "data": {"policy_id": "POL00002", "policy_status": "Renewed", "annual_premium": 13200}}
+{"table": "policies", "operation": "UPDATE", "event_sequence": 1010, "policy_id": "POL00003", "event_timestamp": "2026-12-05T10:50:00Z", "data": {"policy_id": "POL00003", "policy_status": "Cancelled"}}

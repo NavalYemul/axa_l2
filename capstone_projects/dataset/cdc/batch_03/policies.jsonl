@@ -1,0 +1,2 @@
+{"table": "policies", "operation": "UPDATE", "event_sequence": 1014, "policy_id": "POL00004", "event_timestamp": "2026-12-06T10:54:00Z", "data": {"policy_id": "POL00004", "annual_premium": 19800, "sum_insured": 1200000}}
+{"table": "policies", "operation": "DELETE", "event_sequence": 1015, "policy_id": "POL00101", "event_timestamp": "2026-12-06T10:55:00Z", "data": {"policy_id": "POL00101"}}

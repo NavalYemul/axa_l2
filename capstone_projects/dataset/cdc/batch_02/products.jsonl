@@ -1,0 +1,1 @@
+{"table": "products", "operation": "INSERT", "event_sequence": 1012, "product_id": "PRD007", "event_timestamp": "2026-12-05T10:52:00Z", "data": {"product_id": "PRD007", "product_name": "Travel Protect", "line_of_business": "Travel", "coverage_type": "Travel", "base_premium": 5500, "is_active": true}}

@@ -1,0 +1,16 @@
+agent_id,agent_name,region,channel,tier,is_active
+AG001,Agent 01,South,Broker,Gold,True
+AG002,Agent 02,North,Agency,Platinum,True
+AG003,Agent 03,East,Direct,Silver,True
+AG004,Agent 04,West,Broker,Gold,True
+AG005,Agent 05,South,Agency,Platinum,True
+AG006,Agent 06,North,Direct,Silver,True
+AG007,Agent 07,East,Broker,Gold,True
+AG008,Agent 08,West,Agency,Platinum,True
+AG009,Agent 09,South,Direct,Silver,True
+AG010,Agent 10,North,Broker,Gold,True
+AG011,Agent 11,East,Agency,Platinum,True
+AG012,Agent 12,West,Direct,Silver,True
+AG013,Agent 13,South,Broker,Gold,True
+AG014,Agent 14,North,Agency,Platinum,True
+AG015,Agent 15,East,Direct,Silver,True

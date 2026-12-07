@@ -1,0 +1,1 @@
+{"table": "customers", "operation": "UPDATE", "event_sequence": 1013, "customer_id": "C0003", "event_timestamp": "2026-12-06T10:53:00Z", "data": {"customer_id": "C0003", "city": "Bengaluru", "segment": "Affluent", "risk_band": "Low"}}

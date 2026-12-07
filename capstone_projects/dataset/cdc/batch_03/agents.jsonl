@@ -1,0 +1,1 @@
+{"table": "agents", "operation": "INSERT", "event_sequence": 1016, "agent_id": "AG016", "event_timestamp": "2026-12-06T10:56:00Z", "data": {"agent_id": "AG016", "agent_name": "Agent 16", "region": "West", "channel": "Broker", "tier": "Gold", "is_active": true}}

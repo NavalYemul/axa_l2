@@ -1,0 +1,1 @@
+{"table": "products", "operation": "UPDATE", "event_sequence": 1006, "product_id": "PRD006", "event_timestamp": "2026-12-04T10:46:00Z", "data": {"product_id": "PRD006", "base_premium": 28500, "is_active": true}}

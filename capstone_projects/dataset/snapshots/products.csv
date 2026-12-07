@@ -1,0 +1,7 @@
+product_id,product_name,line_of_business,coverage_type,base_premium,is_active
+PRD001,Motor Comprehensive,Motor,Comprehensive,12000,True
+PRD002,Motor Third Party,Motor,Third Party,4500,True
+PRD003,Health Secure,Health,Individual,8500,True
+PRD004,Family Health Plus,Health,Family Floater,18000,True
+PRD005,Home Protect,Property,Home,6500,True
+PRD006,SME Shield,Commercial,SME Package,26000,True

@@ -1,0 +1,1 @@
+{"table": "agents", "operation": "UPDATE", "event_sequence": 1005, "agent_id": "AG002", "event_timestamp": "2026-12-04T10:45:00Z", "data": {"agent_id": "AG002", "region": "West", "tier": "Platinum"}}

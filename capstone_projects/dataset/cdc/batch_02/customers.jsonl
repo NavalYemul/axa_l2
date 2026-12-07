@@ -1,0 +1,2 @@
+{"table": "customers", "operation": "UPDATE", "event_sequence": 1007, "customer_id": "C0002", "event_timestamp": "2026-12-05T10:47:00Z", "data": {"customer_id": "C0002", "city": "Mumbai", "segment": "SME", "risk_band": "High"}}
+{"table": "customers", "operation": "DELETE", "event_sequence": 1008, "customer_id": "C0060", "event_timestamp": "2026-12-05T10:48:00Z", "data": {"customer_id": "C0060"}}
